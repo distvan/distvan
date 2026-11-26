@@ -37,6 +37,7 @@ I am a professional full-stack PHP developer with 10+ years of experience in bui
 ![Azure Developer Associate](https://img.shields.io/badge/Azure-Developer%20Associate-0078D4?logo=microsoftazure&logoColor=white)
 ![Azure DevOps Expert](https://img.shields.io/badge/Azure-DevOps%20Engineer%20Expert-0078D4?logo=microsoftazure&logoColor=white)
 ![AWS AI Practitioner](https://img.shields.io/badge/AWS-AI%20Practitioner-orange?logo=amazonaws&logoColor=white)
+[![Claude Certified Developer Foundations](https://img.shields.io/badge/Anthropic-Claude_Certified_Developer_Foundations-D97757)](https://www.credly.com/badges/d53401a4-6dd4-4fe1-8fa1-a2a61f043e80)
 
 ---
 
