@@ -1,7 +1,6 @@
 # Hi, I'm István 👋
 
-## About Me
-I am a professional full-stack PHP developer with 10+ years of experience in building modern, scalable, and secure applications. I specialize in clean architecture, cloud technologies, and high-quality engineering practices.
+[![CoderCard for @istvan-dobrentei](https://coderlegion.com/codercard/istvan-dobrentei.svg)](https://coderlegion.com/user/istvan-dobrentei?ref=1910&utm_source=codercard&utm_medium=embed)
 
 ---
 
